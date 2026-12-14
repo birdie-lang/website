@@ -12,10 +12,10 @@ import { birdieGrammar } from '../lib/birdie-grammar';
     <div class="hero-copy">
       <p class="hero-kicker">The Birdie programming language</p>
       <h1 id="hero-heading">A language<br />for algorithms<span class="red-period">.</span></h1>
-      <p class="hero-description">Birdie is an experimental language for coding challenges and interview problems. It uses indentation for blocks, and its design includes static typing and built-in stacks and maps.</p>
+      <p class="hero-description">Birdie is an experimental programming language for writing readable algorithms. Try it in your browser or run it from your terminal.</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="/docs">Read the guide <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="#examples">See the code <span aria-hidden="true">↓</span></a>
+        <a class="button button-primary" href="/playground">Try the playground <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="/docs">Read the guide <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <figure class="hero-sample code-sheet">
@@ -37,17 +37,17 @@ import { birdieGrammar } from '../lib/birdie-grammar';
 
   <section class="language-direction wrap" aria-labelledby="direction-heading">
     <div class="direction-intro">
-      <h2 id="direction-heading">Syntax and<br />built-ins.</h2>
-      <p>The examples drive the language design. They cover map lookups, stack operations, binary search, and grouping.</p>
+      <h2 id="direction-heading">Planned<br />features.</h2>
+      <p>The algorithm examples help shape the language. They show how these features could work in real programs.</p>
     </div>
     <dl class="direction-list">
       <div>
         <dt>Types and inference</dt>
-        <dd>Function parameters have explicit types. Local variables, return types, and collection types can be inferred from use.</dd>
+        <dd>The plan is to annotate function parameters and infer types for local variables, return values, and collections.</dd>
       </div>
       <div>
         <dt>Built-in collections</dt>
-        <dd>Lists, maps, and stacks require no imports. Maps can supply a default value or call a factory for missing keys.</dd>
+        <dd>Maps, stacks, and queues are planned as built-ins, alongside the lists you can use today.</dd>
       </div>
       <div>
         <dt>Operation counts</dt>
@@ -59,7 +59,7 @@ import { birdieGrammar } from '../lib/birdie-grammar';
   <section class="next-section wrap" aria-labelledby="next-heading">
     <div class="next-note">
       <h2 id="next-heading">Implementation<br />status.</h2>
-      <p>Try integer and boolean expressions, assignments, branches, and functions in the REPL or the <a href="/playground">browser playground</a>.</p>
+      <p>The Rust interpreter supports integers, booleans, variables, branches, recursive functions, and lists with indexing. Run them in the terminal or the <a href="/playground">browser playground</a>.</p>
       <a class="text-link" href="/docs/roadmap">Roadmap <span aria-hidden="true">↗</span></a>
     </div>
     <a class="contribute-link" href="https://github.com/birdie-lang/birdie">

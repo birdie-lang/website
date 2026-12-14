@@ -6,12 +6,14 @@ section: project
 order: 1
 ---
 
-The [Go interpreter](https://github.com/birdie-lang/birdie) powers both the terminal REPL and the browser playground.
+The [Rust interpreter](https://github.com/birdie-lang/birdie) powers both the terminal REPL and the browser playground.
 
 ## Available
 
 - [x] Indentation-aware lexer
 - [x] Parser and AST for basic expressions and assignments
+- [x] Lists and indexing
+- [x] Run `.bd` files and stdin from the command line
 - [x] Interactive REPL with source diagnostics
 - [x] Integer arithmetic, floor division, and comparisons
 - [x] Boolean literals and equality
@@ -22,9 +24,7 @@ The [Go interpreter](https://github.com/birdie-lang/birdie) powers both the term
 
 ## Next
 
-- [ ] Run `.bd` files from the command line
 - [ ] `while` loops
-- [ ] Lists and indexing
 - [ ] `for` loops and indexed iteration
 - [ ] Maps and key lookup
 - [ ] Static type checking and inference
