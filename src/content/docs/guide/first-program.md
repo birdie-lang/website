@@ -37,6 +37,6 @@ count++  # Increase by one.
 
 The playground parses the whole editor before evaluating it. Top-level statements run in source order, and function bodies run when called. No `main` function is required.
 
-The command-line tool provides an interactive REPL. Running `.bd` files from the command line and static type checking are on the [roadmap](/docs/roadmap).
+Run `birdie` for the interactive REPL, `birdie run add.bd` for a file, or `birdie run -` for standard input. In a file, use `print(add(3, 4))` to display the result.
 
 Continue with [language basics](/docs/guide/basics). The [syntax specification](/docs/specification) records the exact layout and execution rules.

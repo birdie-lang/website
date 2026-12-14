@@ -16,7 +16,7 @@ The [philosophy](/docs/philosophy) explains why Birdie exists and how we choose 
 
 > **Language status**
 >
-> The REPL and [browser playground](/playground) run integer and boolean expressions, variable assignments, conditional branches, and functions. The guide and specification also describe planned features.
+> The REPL and [browser playground](/playground) run integer and boolean expressions, variable assignments, conditional branches, functions, lists, and indexing. The guide and specification also describe planned features.
 
 ## Guide
 
@@ -36,4 +36,4 @@ These pages are the authoritative language specification. The guide explains the
 
 ## Implementation
 
-The Go interpreter and example programs live in the [Birdie repository](https://github.com/birdie-lang/birdie). See the [roadmap](/docs/roadmap) for implemented and planned features.
+The Rust interpreter and example programs live in the [Birdie repository](https://github.com/birdie-lang/birdie). See the [roadmap](/docs/roadmap) for implemented and planned features.
